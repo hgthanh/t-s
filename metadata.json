@@ -1,0 +1,5 @@
+{
+  "name": "Thazh Search",
+  "description": "A next-generation AI search engine integrating Google Gemini with Search Grounding and OpenRouter models for deep reasoning.",
+  "requestFramePermissions": []
+}
